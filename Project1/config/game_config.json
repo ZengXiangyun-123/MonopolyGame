@@ -1,0 +1,130 @@
+{
+  "game_settings": {
+    "Chinese_name": "大富翁游戏",
+    "map_sizes": {
+      "2": 11,
+      "4": 15
+    },
+    "starting_money": 10000,
+    "max_stamina": 3
+  },
+  "building_types": {
+    "empty": {
+      "empty_building": {
+        "level": 0,
+        "cost": 0,
+        "income": 0,
+        "duration": 0
+      }
+    },
+    "government": {
+      "government": {
+        "level": 0,
+        "cost": 0,
+        "income": 0,
+        "duration": 0
+      },
+      "second_government": {
+        "level": 1,
+        "cost": 10000,
+        "income": 500,
+        "duration": 0
+      },
+      "third_government": {
+        "level": 2,
+        "cost": 20000,
+        "income": 1000,
+        "duration": 0
+      }
+    },
+    "start": {
+      "start": {
+        "level": 0,
+        "cost": 0,
+        "income": 200,
+        "duration": 0
+      },
+      "second_start": {
+        "level": 1,
+        "cost": 1000,
+        "income": 500,
+        "duration": 0
+      },
+      "third_start": {
+        "level": 2,
+        "cost": 2000,
+        "income": 1000,
+        "duration": 0
+      }
+    },
+    "amusement_park": {
+      "sky_wheel": {
+        "level": 2,
+        "cost": 5000,
+        "income": 100,
+        "duration": 6
+      },
+      "roller_coaster": {
+        "level": 1,
+        "cost": 2000,
+        "income": 1600,
+        "duration": 2
+      },
+      "drop_tower": {
+        "level": 2,
+        "cost": 5000,
+        "income": 2100,
+        "duration": 1
+      },
+      "swing_ride": {
+        "level": 1,
+        "cost": 2000,
+        "income": 1000,
+        "duration": 3
+      },
+      "pirate_ship": {
+        "level": 0,
+        "cost": 1000,
+        "income": 600,
+        "duration": 4
+      },
+      "merry_go_round": {
+        "level": 0,
+        "cost": 1000,
+        "income": 100,
+        "duration": 5
+      }
+    }
+  },
+  "road_types": {
+    "highway": {
+      "cost": 100,
+      "income": 10
+    },
+    "motorway": {
+      "cost": 500,
+      "income": 30
+    }
+  },
+  "railway_types": {
+    "railway": {
+      "cost": 1000,
+      "income": 60
+    },
+    "high_speed_railway": {
+      "cost": 2000,
+      "income": 100
+    }
+  },
+  "item_types": {
+    "amusement_ticket": {
+      "price": 50
+    },
+    "magical_dice": {
+      "price": 100
+    },
+    "marauders_map": {
+      "price": 150
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "button": {
+    "start_planning_route": "开始规划路线",
+    "start_moving": "开始移动",
+    "end_turn": "结束回合",
+    "vote_and_end_turn": "投票并结束回合",
+    "cancel_moving": "取消移动",
+    "cancel_route_planning": "取消规划路线",
+    "dice0": "无骰子",
+    "dice1": "公路骰子",
+    "dice2": "高速公路骰子",
+    "dice3": "铁路骰子",
+    "dice4": "高速铁路骰子",
+    "add_tile": "购买地块",
+    "add_road": "建造公路",
+    "add_railway": "建造铁路",
+    "construct_building": "建造建筑",
+    "interact_building": "与建筑交互",
+    "back_to_idle": "回到空闲",
+    "back_to_tile": "回到与地块交互",
+    "return": "返回",
+    "submit_proposal": "提交提案",
+    "building_proposal": "提交建筑提案",
+    "road_proposal": "提交公路提案",
+    "railway_proposal": "提交铁路提案",
+    "tax_rate_proposal": "提交税率提案",
+    "tax_rate_change": "税率变化",
+    "yes_vote": "赞成",
+    "no_vote": "反对",
+    "abstain_vote": "弃权",
+    "cancel_construction": "取消建造",
+    "cancel_proposal": "取消提交提案",
+    "buy_ticket": "购买门票",
+    "buy_license": "购买许可证",
+    "pay": "付钱"
+  },
+
+  "building_type": {
+    "EMPTY": "空地",
+    "START": "起点",
+    "GOVERNMENT": "市政府",
+    "SKY_WHEEL": "摩天轮",
+    "ROLLER_COASTER": "过山车",
+    "PIRATE_SHIP": "海盗船",
+    "DROP_TOWER": "跳楼机",
+    "MERRY_GO_ROUND": "旋转木马",
+    "SWING_RIDE": "大摆锤"
+  },
+
+  "building_category": {
+    "EMPTY": "空地",
+    "START": "起点类",
+    "GOVERNMENT": "市政府类",
+    "AMUSEMENT": "游乐设施类"
+  },
+
+  "road_type": {
+    "EMPTY": "无道路",
+    "HIGHWAY": "公路",
+    "MOTORWAY": "高速公路"
+  },
+
+  "railway_type": {
+    "EMPTY": "无铁路",
+    "RAILWAY": "铁路",
+    "HIGH_SPEED_RAILWAY": "高速铁路"
+  },
+
+  "item_type": {
+    "EMPTY": "无",
+    "MAGICAL_DICE": "魔法骰子",
+    "MARAUDERS_MAP": "活点地图",
+    "AMUSEMENT_TICKET": "游乐场门票"
+  },
+
+  "license_type": {
+    "EMPTY": "无",
+    "SECOND_BUILDING_LICENSE": "高层建筑许可证",
+    "THIRD_BUILDING_LICENSE": "超高层建筑许可证"
+  },
+
+  "player_state": {
+    "IDLE": "空闲",
+    "PLANNING_ROUTE": "规划路线",
+    "MOVING": "移动中",
+    "INTERACTING_WITH_BUILDING": "与建筑互动",
+    "INTERACTING_WITH_TILE": "与地块互动",
+    "CONSTRUCTING_BUILDING": "建造建筑",
+    "STAYING": "停留中",
+    "BANKRUPT": "破产",
+    "VOTING": "投票中"
+  },
+
+  "proposal_type": {
+    "BUILDING": "建筑提案",
+    "ROAD": "道路提案",
+    "RAILWAY": "铁路提案",
+    "TAX_RATE": "税率提案"
+  },
+
+  "state_guide": {
+    "IDLE": "按钮：规划路线/开始移动/结束回合\n鼠标移动：查看地块详细信息",
+    "PLANNING_ROUTE": "点击地图：添加相邻地块到路线\n按钮：完成路线/取消路线\n必须经过起点",
+    "MOVING": "按钮选择：\n无骰子（1点）\n公路骰子（6面）\n高速骰子（8面）\n铁路骰子（12面）\n高铁骰子（20面）\n每种骰子的过路费不同，不能移动到对应道路以外的地方",
+    "CONSTRUCTING_BUILDING": "按钮：\n建筑类型(游乐园/政府/起点)\n选择具体建筑\n需要相应许可证，地块等级越高费用越高",
+    "INTERACTING_WITH_TILE": "按钮：\n购买地块/修建道路/修建铁路/建造建筑\n根据地块所有权显示可用操作",
+    "INTERACTING_WITH_BUILDING": "按钮：\n与建筑互动/购买许可证(政府建筑)\n游乐园需要门票，不同建筑有不同效果",
+    "STAYING": "停留状态：\n等待指定回合数结束\n按钮：结束回合",
+    "BANKRUPT": "破产状态：\n无法继续游戏\n等待其他玩家给钱(然而目前是不可能的)",
+    "VOTING": "点击投票：\n赞成/反对/弃权\n所有提案投票结束后自动执行结果\n平局时掷骰子决定，奇数不通过，偶数通过"
+  },
+
+  "message": {
+    "cannot_buy_start": "无法购买起点地块!",
+    "cannot_buy_government": "无法购买市政府地块!",
+    "road_added": "已成功添加公路到地块",
+    "road_upgraded": "已成功升级公路到地块",
+    "road_max_level": "该地块已有高速公路，无法添加",
+    "railway_added": "已成功添加铁路到地块",
+    "railway_upgraded": "已成功升级铁路到地块",
+    "railway_max_level": "该地块已有高速铁路，无法添加",
+    "not_enough_money": "金钱不足",
+    "tile_already_in_route": "该地块已在路线中",
+    "must_be_adjacent": "只能选择相邻的地块",
+    "route_completed": "路线规划完成",
+    "passed_start": "经过起点，获得金币",
+    "moved_to": "移动到位置",
+    "cannot_move_with_dice": "该地块无法通过当前骰子类型移动",
+    "proposal_cost_exceeded": "提案总成本超过政府资金，无法添加提案",
+    "tile_blocked_for_proposal": "地块已被其他提案占用",
+    "tile_not_owned": "地块不是公有的，无法提交提案",
+    "road_max_level_proposal": "地块道路为最高级，无法提交提案",
+    "railway_max_level_proposal": "地块铁路为最高级，无法提交提案",
+    "tile_already_selected": "地块已被选择",
+    "not_adjacent_for_proposal": "道路提案必须连接相邻地块",
+    "government_insufficient_funds": "政府资金不足，无法添加道路"
+  },
+
+  "ui_text": {
+    "player_info": "玩家: {name}\n金钱: {money}\n位置: ({x},{y})\n体力: {stamina}\n路线长度: {route_length}\n状态: {state}",
+    "tile_info": "地块信息:\n位置: ({x},{y})\n所有者: {owner}\n基础建筑: {building1}\n高层建筑: {building2}\n超高层建筑: {building3}\n公路类型: {road}\n铁路类型: {railway}\n价格: {price}",
+    "government_info": "政府信息:\n资金: {money}\n税率: {tax_rate}%",
+    "buildings_available": "可建造建筑:\n{list}",
+    "proposal_info": "提案: {type}\n{details}",
+    "amusement_ticket": "{name}:\n{stamps}"
+  }
+}
